@@ -1,0 +1,36 @@
+{
+  "title": "Audit package: A conditional abelianity theorem for special fourfold pairs with a half-weight divisor (automated triage of an unrefereed preprint)",
+  "upload_type": "software",
+  "publication_date": "2026-12-14",
+  "version": "1.0.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Jensen, Brent Allen",
+      "affiliation": "Radical Blueprinting Research",
+      "orcid": "0009-0007-1004-0742"
+    }
+  ],
+  "description": "<p>Reading map and triage report for the OpenAI Math Release preprint 'A conditional abelianity theorem for special fourfold pairs with a half-weight divisor' (October 5, 2026) and the alternative note in the same folder. Contents: plain-language summary, lemma and section dependency graphs, imported-results tables, constants and quantifier-order tracker, ranked open proof obligations ('check here first'), software-prospect labels, reading-coverage statement, and a list of what was not verified. Scripts: a shared LaTeX lemma-graph parser and small sanity checks of finite arithmetic stated in the paper.</p><p><strong>All source papers are unrefereed preprints. This audit is automated triage, not verification of correctness.</strong> The package takes no position on whether the preprint's proof is correct.</p>",
+  "keywords": [
+    "paper audit",
+    "triage",
+    "abelianity conjecture",
+    "special varieties",
+    "orbifold fundamental group",
+    "LaTeX dependency graph",
+    "OpenAI Math Release"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/openai/math/blob/main/preprints/A-conditional-abelianity-theorem-for-special-fourfold-pairs-with-a-half-weight-divisor-October-5-2026/main.pdf",
+      "scheme": "url",
+      "resource_type": "publication-preprint"
+    }
+  ],
+  "notes": "CC-BY-4.0. Triage audit, not verification. Source preprint not redistributed; check its license at its host. GitHub: https://github.com/ambitionmagician/rbr-fourfold-abelianity-audit. Zenodo DOI: 10.5281/zenodo.25216122.",
+  "doi": "10.5281/zenodo.25216122"
+}

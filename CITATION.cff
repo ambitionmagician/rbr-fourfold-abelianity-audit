@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this audit package, please cite it as below, and cite the source preprint separately."
+title: "Audit package: A conditional abelianity theorem for special fourfold pairs with a half-weight divisor (automated triage of an unrefereed preprint)"
+type: software
+version: "1.0.0"
+date-released: "2026-12-14"
+authors:
+  - family-names: "Jensen"
+    given-names: "Brent Allen"
+    affiliation: "Radical Blueprinting Research"
+    orcid: "https://orcid.org/0009-0007-1004-0742"
+    email: "ambitionmagician@gmail.com"
+abstract: "A reading map for the OpenAI Math Release preprint on virtual abelianity of the orbifold fundamental group of a special fourfold pair with a weight-one-half divisor, conditional on the manifold abelianity theorem: dependency graphs for the main paper and an alternative note, imported-results tables, constants and quantifier tracker, ranked open proof obligations, a shared LaTeX lemma-graph parser, and small sanity checks. All source papers are unrefereed preprints. This audit is automated triage, not verification of correctness."
+keywords:
+  - "paper audit"
+  - "abelianity conjecture"
+  - "special varieties"
+  - "orbifold fundamental group"
+  - "LaTeX dependency graph"
+license: CC-BY-4.0
+doi: "10.5281/zenodo.25216122"
+repository-code: "https://github.com/ambitionmagician/rbr-fourfold-abelianity-audit"
+references:
+  - type: report
+    title: "A conditional abelianity theorem for special fourfold pairs with a half-weight divisor"
+    authors:
+      - name: "OpenAI"
+    year: 2026
+    date-published: "2026-10-05"
+    institution:
+      name: "OpenAI Math Release preprint"
+    url: "https://github.com/openai/math/blob/main/preprints/A-conditional-abelianity-theorem-for-special-fourfold-pairs-with-a-half-weight-divisor-October-5-2026/main.pdf"

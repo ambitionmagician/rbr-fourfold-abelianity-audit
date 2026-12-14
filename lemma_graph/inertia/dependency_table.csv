@@ -1,0 +1,42 @@
+id,kind,title,section,has_proof,depends_on,used_by,citations
+Sec 1,section,"Statement, conventions, and conditional inputs",1,False,Assumption 1.6; Sec 4; Sec 5,,Campana2004; CampanaOrbifolds; CampanaOrbifolds [Conjecture~12.10(1)]; Supplied; Supplied; Wang
+Theorem 1.1,theorem,,1,True,Assumption 1.2; Assumption 1.6; Sec 2; Lemma 2.2; Lemma 3.4; Sec 3.1; Proposition 3.8; Sec 5.3; Lemma 5.4; Proposition 5.5; Lemma 5.6,,
+Assumption 1.2,assumption,Companion Theorem 1.1,1,False,,Theorem 1.1; Sec 3.1,
+Assumption 1.3,assumption,Companion Theorem 2.1,1,False,,Lemma 2.2; Sec 3.1,
+Assumption 1.4,assumption,Companion Theorem 2.3,1,False,,Lemma 4.1; Proposition 4.3,
+Assumption 1.5,assumption,Companion Theorem 2.5,1,False,,Sec 5.1; Lemma 5.3,
+Assumption 1.6,assumption,Companion Theorem 4.1,1,False,,Sec 1; Theorem 1.1; Proposition 4.4,
+Sec 2,section,Root differentials and finite covers,2,False,,Theorem 1.1,GAGA; CampanaSurvey [Theorems~4.14--4.15]
+Lemma 2.1,lemma,Auxiliary projective source,2,True,Lemma 3.1,Lemma 2.2; Sec 4.1; Proposition 4.3; Proposition 4.4,Wlodarczyk [Theorems~1.0.2--1.0.3]
+Lemma 2.2,lemma,Saturated lines and the differential bound,2,True,Assumption 1.3; Lemma 2.1,Theorem 1.1; Sec 3.1; Proposition 3.6,
+Proposition 2.3,proposition,Finite stability,2,True,,Sec 3.1; Proposition 3.8,CampanaOrbifolds [Proposition~9.11]
+Sec 3,section,"Open fibre images, inertia, and the Albanese kernel",3,False,,Sec 3.1,
+Lemma 3.1,lemma,Complement groups and dominant maps,3,True,,Lemma 2.1; Lemma 3.2; Sec 3.1; Proposition 3.6; Sec 4.1; Sec 4.2,
+Lemma 3.2,lemma,Open fibre images,3,True,Lemma 3.1,Lemma 3.3; Proposition 3.6; Sec 4.2; Proposition 4.3,
+Lemma 3.3,lemma,Actual inertia,3,True,Lemma 3.2,Lemma 3.4; Proposition 3.6; Sec 4.4,
+Lemma 3.4,lemma,Weighted local divisibility,3,True,Lemma 3.3,Theorem 1.1; Proposition 3.6,
+Lemma 3.5,lemma,Vanishing in root coordinates,3,True,,Proposition 3.6,
+Sec 3.1,section,Removing the finite-cover cases,3,False,Assumption 1.2; Assumption 1.3; Lemma 2.2; Proposition 2.3; Sec 3; Lemma 3.1,Theorem 1.1; Proposition 3.8,
+Proposition 3.6,proposition,The Albanese kernel,3,True,Lemma 2.2; Lemma 3.1; Lemma 3.2; Lemma 3.3; Lemma 3.4; Lemma 3.5,Proposition 3.8; Lemma 5.3,
+Lemma 3.7,lemma,Finite kernels over a lattice,3,True,,Proposition 3.8,
+Proposition 3.8,proposition,The remaining group and its covers,3,True,Proposition 2.3; Sec 3.1; Proposition 3.6; Lemma 3.7,Theorem 1.1; Sec 4,Nica
+Sec 4,section,A minimum on open fibres and a compatible positivity source,4,False,Proposition 3.8,Sec 1,
+Sec 4.1,section,Descent of a reduction from an auxiliary manifold,4,False,Lemma 2.1; Lemma 3.1,,
+Lemma 4.1,lemma,,4,True,Assumption 1.4,Proposition 4.3; Proposition 4.4,
+Sec 4.2,section,Good fibres and a covering family,4,False,Lemma 3.1; Lemma 3.2; Lemma 4.2,Proposition 4.3; Proposition 4.4,
+Lemma 4.2,lemma,,4,True,,Sec 4.2,Hironaka; Stacks
+Sec 4.3,section,The intermediate fibration and its quotients,4,False,,Sec 4.4; Proposition 4.4; Sec 5.3,
+Proposition 4.3,proposition,,4,True,Assumption 1.4; Lemma 2.1; Lemma 3.2; Lemma 4.1; Sec 4.2,Proposition 4.4,
+Sec 4.4,section,Actual inertia and fibrewise bigness,4,False,Lemma 3.3; Sec 4.3,,
+Proposition 4.4,proposition,,4,True,Assumption 1.6; Lemma 2.1; Lemma 4.1; Sec 4.2; Sec 4.3; Proposition 4.3,Sec 5; Sec 5.1,
+Sec 5,section,Descent of positivity through the Iitaka fibration,5,False,Proposition 4.4,Sec 1,
+Sec 5.1,section,A minimum over models and isogenies,5,False,Assumption 1.5; Proposition 4.4,Proposition 5.5,
+Lemma 5.1,lemma,,5,True,,Lemma 5.3,
+Lemma 5.2,lemma,,5,True,,Lemma 5.3,
+Sec 5.2,section,The Iitaka fibres are birational to torus translates,5,False,Lemma 5.3,,
+Lemma 5.3,lemma,,5,True,Assumption 1.5; Proposition 3.6; Lemma 5.1; Lemma 5.2,Sec 5.2; Lemma 5.4,
+Sec 5.3,section,A torus-bundle model and its actual boundary,5,False,Sec 4.3,Theorem 1.1; Proposition 5.5,
+Lemma 5.4,lemma,,5,True,Lemma 5.3,Theorem 1.1; Proposition 5.5,
+Proposition 5.5,proposition,,5,True,Sec 5.1; Sec 5.3; Lemma 5.4,Theorem 1.1,
+Sec 5.4,section,Preparing the base and constructing the differential line,5,False,,,
+Lemma 5.6,lemma,,5,True,,Theorem 1.1,Stacks; Hironaka

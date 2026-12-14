@@ -1,0 +1,1145 @@
+{
+ "nodes": [
+  {
+   "id": "Front",
+   "kind": "prose",
+   "number": "0",
+   "title": "Abstract and front matter",
+   "section": "0",
+   "labels": [],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Sec 1",
+   "kind": "section",
+   "number": "1",
+   "title": "Statement, conventions, and conditional inputs",
+   "section": "1",
+   "labels": [
+    "in:statement"
+   ],
+   "has_proof": false,
+   "cites": [
+    [
+     "Campana2004",
+     ""
+    ],
+    [
+     "CampanaOrbifolds",
+     ""
+    ],
+    [
+     "CampanaOrbifolds",
+     "Conjecture~12.10(1)"
+    ],
+    [
+     "Supplied",
+     ""
+    ],
+    [
+     "Supplied",
+     ""
+    ],
+    [
+     "Wang",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "Theorem 1.1",
+   "kind": "theorem",
+   "number": "1.1",
+   "title": "",
+   "section": "1",
+   "labels": [
+    "in:main",
+    "in:final-divisibility",
+    "in:final-sections"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Assumption 1.2",
+   "kind": "assumption",
+   "number": "1.2",
+   "title": "Companion Theorem 1.1",
+   "section": "1",
+   "labels": [
+    "in:input-manifold"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Assumption 1.3",
+   "kind": "assumption",
+   "number": "1.3",
+   "title": "Companion Theorem 2.1",
+   "section": "1",
+   "labels": [
+    "in:input-special"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Assumption 1.4",
+   "kind": "assumption",
+   "number": "1.4",
+   "title": "Companion Theorem 2.3",
+   "section": "1",
+   "labels": [
+    "in:input-reduction"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Assumption 1.5",
+   "kind": "assumption",
+   "number": "1.5",
+   "title": "Companion Theorem 2.5",
+   "section": "1",
+   "labels": [
+    "in:input-tori"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Assumption 1.6",
+   "kind": "assumption",
+   "number": "1.6",
+   "title": "Companion Theorem 4.1",
+   "section": "1",
+   "labels": [
+    "in:input-positive"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Sec 2",
+   "kind": "section",
+   "number": "2",
+   "title": "Root differentials and finite covers",
+   "section": "2",
+   "labels": [
+    "in:foundations",
+    "in:rounding"
+   ],
+   "has_proof": false,
+   "cites": [
+    [
+     "GAGA",
+     ""
+    ],
+    [
+     "CampanaSurvey",
+     "Theorems~4.14--4.15"
+    ]
+   ]
+  },
+  {
+   "id": "Lemma 2.1",
+   "kind": "lemma",
+   "number": "2.1",
+   "title": "Auxiliary projective source",
+   "section": "2",
+   "labels": [
+    "in:auxiliary"
+   ],
+   "has_proof": true,
+   "cites": [
+    [
+     "Wlodarczyk",
+     "Theorems~1.0.2--1.0.3"
+    ]
+   ]
+  },
+  {
+   "id": "Lemma 2.2",
+   "kind": "lemma",
+   "number": "2.2",
+   "title": "Saturated lines and the differential bound",
+   "section": "2",
+   "labels": [
+    "in:root-bound"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Proposition 2.3",
+   "kind": "proposition",
+   "number": "2.3",
+   "title": "Finite stability",
+   "section": "2",
+   "labels": [
+    "in:finite-stability"
+   ],
+   "has_proof": true,
+   "cites": [
+    [
+     "CampanaOrbifolds",
+     "Proposition~9.11"
+    ]
+   ]
+  },
+  {
+   "id": "Sec 3",
+   "kind": "section",
+   "number": "3",
+   "title": "Open fibre images, inertia, and the Albanese kernel",
+   "section": "3",
+   "labels": [
+    "in:inertia",
+    "in:orbifold-presentation"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Lemma 3.1",
+   "kind": "lemma",
+   "number": "3.1",
+   "title": "Complement groups and dominant maps",
+   "section": "3",
+   "labels": [
+    "in:topology"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Lemma 3.2",
+   "kind": "lemma",
+   "number": "3.2",
+   "title": "Open fibre images",
+   "section": "3",
+   "labels": [
+    "in:open-images",
+    "in:base-monodromy"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Lemma 3.3",
+   "kind": "lemma",
+   "number": "3.3",
+   "title": "Actual inertia",
+   "section": "3",
+   "labels": [
+    "in:actual-inertia",
+    "in:boundary"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Lemma 3.4",
+   "kind": "lemma",
+   "number": "3.4",
+   "title": "Weighted local divisibility",
+   "section": "3",
+   "labels": [
+    "in:local-divisibility",
+    "in:divisibility"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Lemma 3.5",
+   "kind": "lemma",
+   "number": "3.5",
+   "title": "Vanishing in root coordinates",
+   "section": "3",
+   "labels": [
+    "in:weighted-vanishing"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Sec 3.1",
+   "kind": "section",
+   "number": "3.1",
+   "title": "Removing the finite-cover cases",
+   "section": "3",
+   "labels": [
+    "in:finite-cover-cases",
+    "in:lattice-extension"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Proposition 3.6",
+   "kind": "proposition",
+   "number": "3.6",
+   "title": "The Albanese kernel",
+   "section": "3",
+   "labels": [
+    "in:kernel",
+    "in:kernel-image"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Lemma 3.7",
+   "kind": "lemma",
+   "number": "3.7",
+   "title": "Finite kernels over a lattice",
+   "section": "3",
+   "labels": [
+    "in:finite-by-lattice"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Proposition 3.8",
+   "kind": "proposition",
+   "number": "3.8",
+   "title": "The remaining group and its covers",
+   "section": "3",
+   "labels": [
+    "in:group-reduction"
+   ],
+   "has_proof": true,
+   "cites": [
+    [
+     "Nica",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "Sec 4",
+   "kind": "section",
+   "number": "4",
+   "title": "A minimum on open fibres and a compatible positivity source",
+   "section": "4",
+   "labels": [
+    "in:minimality",
+    "in:reduced-sequence"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Sec 4.1",
+   "kind": "section",
+   "number": "4.1",
+   "title": "Descent of a reduction from an auxiliary manifold",
+   "section": "4",
+   "labels": [],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Lemma 4.1",
+   "kind": "lemma",
+   "number": "4.1",
+   "title": "",
+   "section": "4",
+   "labels": [
+    "in:descended-reduction"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Sec 4.2",
+   "kind": "section",
+   "number": "4.2",
+   "title": "Good fibres and a covering family",
+   "section": "4",
+   "labels": [
+    "in:dimension-minimum",
+    "in:ell-range",
+    "in:normal-C"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Lemma 4.2",
+   "kind": "lemma",
+   "number": "4.2",
+   "title": "",
+   "section": "4",
+   "labels": [
+    "in:cycle-families"
+   ],
+   "has_proof": true,
+   "cites": [
+    [
+     "Hironaka",
+     ""
+    ],
+    [
+     "Stacks",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "Sec 4.3",
+   "kind": "section",
+   "number": "4.3",
+   "title": "The intermediate fibration and its quotients",
+   "section": "4",
+   "labels": [
+    "in:isogeny-groups"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Proposition 4.3",
+   "kind": "proposition",
+   "number": "4.3",
+   "title": "",
+   "section": "4",
+   "labels": [
+    "in:intermediate",
+    "in:RQ-sequence"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Sec 4.4",
+   "kind": "section",
+   "number": "4.4",
+   "title": "Actual inertia and fibrewise bigness",
+   "section": "4",
+   "labels": [
+    "in:true-boundary"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Proposition 4.4",
+   "kind": "proposition",
+   "number": "4.4",
+   "title": "",
+   "section": "4",
+   "labels": [
+    "in:fibre-big",
+    "in:q-positive"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Sec 5",
+   "kind": "section",
+   "number": "5",
+   "title": "Descent of positivity through the Iitaka fibration",
+   "section": "5",
+   "labels": [
+    "in:descent"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Sec 5.1",
+   "kind": "section",
+   "number": "5.1",
+   "title": "A minimum over models and isogenies",
+   "section": "5",
+   "labels": [
+    "in:adjoint-lower-bound",
+    "in:adjoint-minimum",
+    "in:auxiliary-boundary"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Lemma 5.1",
+   "kind": "lemma",
+   "number": "5.1",
+   "title": "",
+   "section": "5",
+   "labels": [
+    "in:iitaka-fibre",
+    "in:ample-remainder"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Lemma 5.2",
+   "kind": "lemma",
+   "number": "5.2",
+   "title": "",
+   "section": "5",
+   "labels": [
+    "in:common-fibres"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Sec 5.2",
+   "kind": "section",
+   "number": "5.2",
+   "title": "The Iitaka fibres are birational to torus translates",
+   "section": "5",
+   "labels": [],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Lemma 5.3",
+   "kind": "lemma",
+   "number": "5.3",
+   "title": "",
+   "section": "5",
+   "labels": [
+    "in:torus-fibres"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Sec 5.3",
+   "kind": "section",
+   "number": "5.3",
+   "title": "A torus-bundle model and its actual boundary",
+   "section": "5",
+   "labels": [
+    "in:torus-bundle",
+    "in:canonical-bundle"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Lemma 5.4",
+   "kind": "lemma",
+   "number": "5.4",
+   "title": "",
+   "section": "5",
+   "labels": [
+    "in:vertical-boundary",
+    "in:boundary-pullback"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Proposition 5.5",
+   "kind": "proposition",
+   "number": "5.5",
+   "title": "",
+   "section": "5",
+   "labels": [
+    "in:base-big"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Sec 5.4",
+   "kind": "section",
+   "number": "5.4",
+   "title": "Preparing the base and constructing the differential line",
+   "section": "5",
+   "labels": [],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Lemma 5.6",
+   "kind": "lemma",
+   "number": "5.6",
+   "title": "",
+   "section": "5",
+   "labels": [
+    "in:neatness"
+   ],
+   "has_proof": true,
+   "cites": [
+    [
+     "Stacks",
+     ""
+    ],
+    [
+     "Hironaka",
+     ""
+    ]
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "from": "Sec 1",
+   "to": "Sec 4",
+   "count": 1,
+   "labels": [
+    "in:minimality"
+   ]
+  },
+  {
+   "from": "Sec 1",
+   "to": "Sec 5",
+   "count": 1,
+   "labels": [
+    "in:descent"
+   ]
+  },
+  {
+   "from": "Sec 1",
+   "to": "Assumption 1.6",
+   "count": 1,
+   "labels": [
+    "in:input-positive"
+   ]
+  },
+  {
+   "from": "Theorem 1.1",
+   "to": "Assumption 1.2",
+   "count": 2,
+   "labels": [
+    "in:input-manifold"
+   ]
+  },
+  {
+   "from": "Theorem 1.1",
+   "to": "Assumption 1.6",
+   "count": 1,
+   "labels": [
+    "in:input-positive"
+   ]
+  },
+  {
+   "from": "Theorem 1.1",
+   "to": "Lemma 5.6",
+   "count": 2,
+   "labels": [
+    "in:neatness"
+   ]
+  },
+  {
+   "from": "Theorem 1.1",
+   "to": "Proposition 5.5",
+   "count": 2,
+   "labels": [
+    "in:base-big"
+   ]
+  },
+  {
+   "from": "Theorem 1.1",
+   "to": "Sec 5.3",
+   "count": 1,
+   "labels": [
+    "in:torus-bundle"
+   ]
+  },
+  {
+   "from": "Theorem 1.1",
+   "to": "Lemma 3.4",
+   "count": 1,
+   "labels": [
+    "in:local-divisibility"
+   ]
+  },
+  {
+   "from": "Theorem 1.1",
+   "to": "Lemma 5.4",
+   "count": 1,
+   "labels": [
+    "in:boundary-pullback"
+   ]
+  },
+  {
+   "from": "Theorem 1.1",
+   "to": "Sec 2",
+   "count": 1,
+   "labels": [
+    "in:foundations"
+   ]
+  },
+  {
+   "from": "Theorem 1.1",
+   "to": "Lemma 2.2",
+   "count": 1,
+   "labels": [
+    "in:root-bound"
+   ]
+  },
+  {
+   "from": "Theorem 1.1",
+   "to": "Proposition 3.8",
+   "count": 1,
+   "labels": [
+    "in:group-reduction"
+   ]
+  },
+  {
+   "from": "Theorem 1.1",
+   "to": "Sec 3.1",
+   "count": 1,
+   "labels": [
+    "in:finite-cover-cases"
+   ]
+  },
+  {
+   "from": "Lemma 2.1",
+   "to": "Lemma 3.1",
+   "count": 1,
+   "labels": [
+    "in:topology"
+   ]
+  },
+  {
+   "from": "Lemma 2.2",
+   "to": "Lemma 2.1",
+   "count": 1,
+   "labels": [
+    "in:auxiliary"
+   ]
+  },
+  {
+   "from": "Lemma 2.2",
+   "to": "Assumption 1.3",
+   "count": 1,
+   "labels": [
+    "in:input-special"
+   ]
+  },
+  {
+   "from": "Lemma 3.2",
+   "to": "Lemma 3.1",
+   "count": 1,
+   "labels": [
+    "in:topology"
+   ]
+  },
+  {
+   "from": "Lemma 3.3",
+   "to": "Lemma 3.2",
+   "count": 1,
+   "labels": [
+    "in:base-monodromy"
+   ]
+  },
+  {
+   "from": "Lemma 3.4",
+   "to": "Lemma 3.3",
+   "count": 1,
+   "labels": [
+    "in:actual-inertia"
+   ]
+  },
+  {
+   "from": "Sec 3.1",
+   "to": "Lemma 2.2",
+   "count": 1,
+   "labels": [
+    "in:root-bound"
+   ]
+  },
+  {
+   "from": "Sec 3.1",
+   "to": "Assumption 1.2",
+   "count": 2,
+   "labels": [
+    "in:input-manifold"
+   ]
+  },
+  {
+   "from": "Sec 3.1",
+   "to": "Sec 3",
+   "count": 2,
+   "labels": [
+    "in:orbifold-presentation"
+   ]
+  },
+  {
+   "from": "Sec 3.1",
+   "to": "Lemma 3.1",
+   "count": 1,
+   "labels": [
+    "in:topology"
+   ]
+  },
+  {
+   "from": "Sec 3.1",
+   "to": "Proposition 2.3",
+   "count": 2,
+   "labels": [
+    "in:finite-stability"
+   ]
+  },
+  {
+   "from": "Sec 3.1",
+   "to": "Assumption 1.3",
+   "count": 1,
+   "labels": [
+    "in:input-special"
+   ]
+  },
+  {
+   "from": "Proposition 3.6",
+   "to": "Lemma 3.2",
+   "count": 1,
+   "labels": [
+    "in:open-images"
+   ]
+  },
+  {
+   "from": "Proposition 3.6",
+   "to": "Lemma 3.3",
+   "count": 1,
+   "labels": [
+    "in:actual-inertia"
+   ]
+  },
+  {
+   "from": "Proposition 3.6",
+   "to": "Lemma 3.4",
+   "count": 1,
+   "labels": [
+    "in:local-divisibility"
+   ]
+  },
+  {
+   "from": "Proposition 3.6",
+   "to": "Lemma 3.5",
+   "count": 1,
+   "labels": [
+    "in:weighted-vanishing"
+   ]
+  },
+  {
+   "from": "Proposition 3.6",
+   "to": "Lemma 2.2",
+   "count": 1,
+   "labels": [
+    "in:root-bound"
+   ]
+  },
+  {
+   "from": "Proposition 3.6",
+   "to": "Lemma 3.1",
+   "count": 1,
+   "labels": [
+    "in:topology"
+   ]
+  },
+  {
+   "from": "Proposition 3.8",
+   "to": "Sec 3.1",
+   "count": 1,
+   "labels": [
+    "in:lattice-extension"
+   ]
+  },
+  {
+   "from": "Proposition 3.8",
+   "to": "Proposition 3.6",
+   "count": 2,
+   "labels": [
+    "in:kernel",
+    "in:kernel-image"
+   ]
+  },
+  {
+   "from": "Proposition 3.8",
+   "to": "Lemma 3.7",
+   "count": 1,
+   "labels": [
+    "in:finite-by-lattice"
+   ]
+  },
+  {
+   "from": "Proposition 3.8",
+   "to": "Proposition 2.3",
+   "count": 1,
+   "labels": [
+    "in:finite-stability"
+   ]
+  },
+  {
+   "from": "Sec 4",
+   "to": "Proposition 3.8",
+   "count": 1,
+   "labels": [
+    "in:group-reduction"
+   ]
+  },
+  {
+   "from": "Sec 4.1",
+   "to": "Lemma 3.1",
+   "count": 1,
+   "labels": [
+    "in:topology"
+   ]
+  },
+  {
+   "from": "Sec 4.1",
+   "to": "Lemma 2.1",
+   "count": 1,
+   "labels": [
+    "in:auxiliary"
+   ]
+  },
+  {
+   "from": "Lemma 4.1",
+   "to": "Assumption 1.4",
+   "count": 1,
+   "labels": [
+    "in:input-reduction"
+   ]
+  },
+  {
+   "from": "Sec 4.2",
+   "to": "Lemma 4.2",
+   "count": 2,
+   "labels": [
+    "in:cycle-families"
+   ]
+  },
+  {
+   "from": "Sec 4.2",
+   "to": "Lemma 3.2",
+   "count": 1,
+   "labels": [
+    "in:open-images"
+   ]
+  },
+  {
+   "from": "Sec 4.2",
+   "to": "Lemma 3.1",
+   "count": 1,
+   "labels": [
+    "in:topology"
+   ]
+  },
+  {
+   "from": "Proposition 4.3",
+   "to": "Lemma 2.1",
+   "count": 1,
+   "labels": [
+    "in:auxiliary"
+   ]
+  },
+  {
+   "from": "Proposition 4.3",
+   "to": "Lemma 4.1",
+   "count": 2,
+   "labels": [
+    "in:descended-reduction"
+   ]
+  },
+  {
+   "from": "Proposition 4.3",
+   "to": "Assumption 1.4",
+   "count": 1,
+   "labels": [
+    "in:input-reduction"
+   ]
+  },
+  {
+   "from": "Proposition 4.3",
+   "to": "Lemma 3.2",
+   "count": 1,
+   "labels": [
+    "in:open-images"
+   ]
+  },
+  {
+   "from": "Proposition 4.3",
+   "to": "Sec 4.2",
+   "count": 2,
+   "labels": [
+    "in:dimension-minimum",
+    "in:normal-C"
+   ]
+  },
+  {
+   "from": "Sec 4.4",
+   "to": "Lemma 3.3",
+   "count": 1,
+   "labels": [
+    "in:actual-inertia"
+   ]
+  },
+  {
+   "from": "Sec 4.4",
+   "to": "Sec 4.3",
+   "count": 1,
+   "labels": [
+    "in:isogeny-groups"
+   ]
+  },
+  {
+   "from": "Proposition 4.4",
+   "to": "Proposition 4.3",
+   "count": 1,
+   "labels": [
+    "in:intermediate"
+   ]
+  },
+  {
+   "from": "Proposition 4.4",
+   "to": "Lemma 2.1",
+   "count": 1,
+   "labels": [
+    "in:auxiliary"
+   ]
+  },
+  {
+   "from": "Proposition 4.4",
+   "to": "Assumption 1.6",
+   "count": 2,
+   "labels": [
+    "in:input-positive"
+   ]
+  },
+  {
+   "from": "Proposition 4.4",
+   "to": "Lemma 4.1",
+   "count": 1,
+   "labels": [
+    "in:descended-reduction"
+   ]
+  },
+  {
+   "from": "Proposition 4.4",
+   "to": "Sec 4.2",
+   "count": 2,
+   "labels": [
+    "in:dimension-minimum"
+   ]
+  },
+  {
+   "from": "Proposition 4.4",
+   "to": "Sec 4.3",
+   "count": 1,
+   "labels": [
+    "in:isogeny-groups"
+   ]
+  },
+  {
+   "from": "Sec 5",
+   "to": "Proposition 4.4",
+   "count": 1,
+   "labels": [
+    "in:fibre-big"
+   ]
+  },
+  {
+   "from": "Sec 5.1",
+   "to": "Assumption 1.5",
+   "count": 1,
+   "labels": [
+    "in:input-tori"
+   ]
+  },
+  {
+   "from": "Sec 5.1",
+   "to": "Proposition 4.4",
+   "count": 1,
+   "labels": [
+    "in:fibre-big"
+   ]
+  },
+  {
+   "from": "Sec 5.2",
+   "to": "Lemma 5.3",
+   "count": 1,
+   "labels": [
+    "in:torus-fibres"
+   ]
+  },
+  {
+   "from": "Lemma 5.3",
+   "to": "Lemma 5.1",
+   "count": 2,
+   "labels": [
+    "in:iitaka-fibre"
+   ]
+  },
+  {
+   "from": "Lemma 5.3",
+   "to": "Assumption 1.5",
+   "count": 2,
+   "labels": [
+    "in:input-tori"
+   ]
+  },
+  {
+   "from": "Lemma 5.3",
+   "to": "Lemma 5.2",
+   "count": 1,
+   "labels": [
+    "in:common-fibres"
+   ]
+  },
+  {
+   "from": "Lemma 5.3",
+   "to": "Proposition 3.6",
+   "count": 1,
+   "labels": [
+    "in:kernel"
+   ]
+  },
+  {
+   "from": "Sec 5.3",
+   "to": "Sec 4.3",
+   "count": 1,
+   "labels": [
+    "in:isogeny-groups"
+   ]
+  },
+  {
+   "from": "Lemma 5.4",
+   "to": "Lemma 5.3",
+   "count": 1,
+   "labels": [
+    "in:torus-fibres"
+   ]
+  },
+  {
+   "from": "Proposition 5.5",
+   "to": "Lemma 5.4",
+   "count": 3,
+   "labels": [
+    "in:boundary-pullback",
+    "in:vertical-boundary"
+   ]
+  },
+  {
+   "from": "Proposition 5.5",
+   "to": "Sec 5.1",
+   "count": 1,
+   "labels": [
+    "in:adjoint-minimum"
+   ]
+  },
+  {
+   "from": "Proposition 5.5",
+   "to": "Sec 5.3",
+   "count": 1,
+   "labels": [
+    "in:canonical-bundle"
+   ]
+  }
+ ],
+ "unresolved_refs": {},
+ "missing_inputs": []
+}

@@ -1,0 +1,43 @@
+Node               Title                              Depends on
+----------------------------------------------------------------
+Sec 1              Statement, conventions, and condi  Assumption 1.6, Sec 4, Sec 5
+Theorem 1.1                                           Assumption 1.2, Assumption 1.6, Sec 2, Lemma 2.2, Lemma 3.4, Sec 3.1, Proposition 3.8, Sec 5.3, Lemma 5.4, Proposition 5.5, Lemma 5.6
+Assumption 1.2     Companion Theorem 1.1              -
+Assumption 1.3     Companion Theorem 2.1              -
+Assumption 1.4     Companion Theorem 2.3              -
+Assumption 1.5     Companion Theorem 2.5              -
+Assumption 1.6     Companion Theorem 4.1              -
+Sec 2              Root differentials and finite cov  -
+Lemma 2.1          Auxiliary projective source        Lemma 3.1
+Lemma 2.2          Saturated lines and the different  Assumption 1.3, Lemma 2.1
+Proposition 2.3    Finite stability                   -
+Sec 3              Open fibre images, inertia, and t  -
+Lemma 3.1          Complement groups and dominant ma  -
+Lemma 3.2          Open fibre images                  Lemma 3.1
+Lemma 3.3          Actual inertia                     Lemma 3.2
+Lemma 3.4          Weighted local divisibility        Lemma 3.3
+Lemma 3.5          Vanishing in root coordinates      -
+Sec 3.1            Removing the finite-cover cases    Assumption 1.2, Assumption 1.3, Lemma 2.2, Proposition 2.3, Sec 3, Lemma 3.1
+Proposition 3.6    The Albanese kernel                Lemma 2.2, Lemma 3.1, Lemma 3.2, Lemma 3.3, Lemma 3.4, Lemma 3.5
+Lemma 3.7          Finite kernels over a lattice      -
+Proposition 3.8    The remaining group and its cover  Proposition 2.3, Sec 3.1, Proposition 3.6, Lemma 3.7
+Sec 4              A minimum on open fibres and a co  Proposition 3.8
+Sec 4.1            Descent of a reduction from an au  Lemma 2.1, Lemma 3.1
+Lemma 4.1                                             Assumption 1.4
+Sec 4.2            Good fibres and a covering family  Lemma 3.1, Lemma 3.2, Lemma 4.2
+Lemma 4.2                                             -
+Sec 4.3            The intermediate fibration and it  -
+Proposition 4.3                                       Assumption 1.4, Lemma 2.1, Lemma 3.2, Lemma 4.1, Sec 4.2
+Sec 4.4            Actual inertia and fibrewise bign  Lemma 3.3, Sec 4.3
+Proposition 4.4                                       Assumption 1.6, Lemma 2.1, Lemma 4.1, Sec 4.2, Sec 4.3, Proposition 4.3
+Sec 5              Descent of positivity through the  Proposition 4.4
+Sec 5.1            A minimum over models and isogeni  Assumption 1.5, Proposition 4.4
+Lemma 5.1                                             -
+Lemma 5.2                                             -
+Sec 5.2            The Iitaka fibres are birational   Lemma 5.3
+Lemma 5.3                                             Assumption 1.5, Proposition 3.6, Lemma 5.1, Lemma 5.2
+Sec 5.3            A torus-bundle model and its actu  Sec 4.3
+Lemma 5.4                                             Lemma 5.3
+Proposition 5.5                                       Sec 5.1, Sec 5.3, Lemma 5.4
+Sec 5.4            Preparing the base and constructi  -
+Lemma 5.6                                             -

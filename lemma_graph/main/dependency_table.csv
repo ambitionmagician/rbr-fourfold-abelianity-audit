@@ -1,0 +1,21 @@
+id,kind,title,section,has_proof,depends_on,used_by,citations
+Sec 1,section,Statement and context,1,False,Definition 1.1; Assumption 1.2; Theorem 1.3; Remark 2.3; Proposition 3.1; Sec A,Sec 4,Campana2004; CampanaOrbifolds [Conjecture~12.10(1)]; CampanaSurvey [Conjecture~11.2]; CampanaOrbifolds [Theorem~8.9]; Supplied; GAGA
+Definition 1.1,definition,,1,False,,Sec 1; Assumption 1.2; Remark 2.3,
+Assumption 1.2,assumption,Manifold abelianity,1,False,Definition 1.1,Sec 1; Theorem 1.3; Proposition 3.1; Sec A,
+Theorem 1.3,theorem,,1,True,Assumption 1.2; Proposition 3.1; Proposition 4.1,Sec 1; Sec A,
+Sec 2,section,Differential lines and section ratios,2,False,,,
+Lemma 2.1,lemma,Closed-form argument,2,True,,Proposition 3.1,Hironaka; Demailly
+Lemma 2.2,lemma,Saturated meromorphic directions,2,True,,Remark 2.3; Proposition 3.1,
+Remark 2.3,remark,Comparison of differential conventions,2,False,Definition 1.1; Lemma 2.2,Sec 1,
+Lemma 2.4,lemma,Rational descent,2,True,,Proposition 3.1,
+Sec 3,section,A manifold criterion for specialness and fundamental groups,3,False,,,
+Proposition 3.1,proposition,Transfer criterion,3,True,Assumption 1.2; Lemma 2.1; Lemma 2.2; Lemma 2.4,Sec 1; Theorem 1.3; Sec 4; Proposition 4.1; Sec A,Ehresmann
+Sec 4,section,Four genus-one factors over the root orbifold,4,False,Sec 1; Proposition 3.1,Lemma 4.2,
+Proposition 4.1,proposition,,4,True,Proposition 3.1; Lemma 4.4,Theorem 1.3,
+Lemma 4.2,lemma,Simultaneous parameter choice,4,True,Sec 4,,
+Lemma 4.3,lemma,Projectivity,4,True,,,GAGA; Stacks [Tag~01WG]
+Lemma 4.4,lemma,Fibres and submersions over base divisors,4,True,,Proposition 4.1,Stacks [Tag~01XS]
+Sec A,section,An alternative construction using auxiliary double covers,A,False,Assumption 1.2; Theorem 1.3; Proposition 3.1,Sec 1,
+Lemma A.1,lemma,An auxiliary branched cover,A,True,,Proposition A.3,
+Lemma A.2,lemma,An action on a product of elliptic curves,A,True,,Proposition A.3,
+Proposition A.3,proposition,A manifold model of dimension fourteen,A,True,Lemma A.1; Lemma A.2,,

@@ -1,0 +1,612 @@
+{
+ "nodes": [
+  {
+   "id": "Front",
+   "kind": "prose",
+   "number": "0",
+   "title": "Abstract and front matter",
+   "section": "0",
+   "labels": [],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Sec 1",
+   "kind": "section",
+   "number": "1",
+   "title": "Statement and context",
+   "section": "1",
+   "labels": [
+    "eq:root-chart",
+    "eq:root-line"
+   ],
+   "has_proof": false,
+   "cites": [
+    [
+     "Campana2004",
+     ""
+    ],
+    [
+     "CampanaOrbifolds",
+     "Conjecture~12.10(1)"
+    ],
+    [
+     "CampanaSurvey",
+     "Conjecture~11.2"
+    ],
+    [
+     "CampanaOrbifolds",
+     "Theorem~8.9"
+    ],
+    [
+     "Supplied",
+     ""
+    ],
+    [
+     "GAGA",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "Definition 1.1",
+   "kind": "definition",
+   "number": "1.1",
+   "title": "",
+   "section": "1",
+   "labels": [
+    "def:special"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Assumption 1.2",
+   "kind": "assumption",
+   "number": "1.2",
+   "title": "Manifold abelianity",
+   "section": "1",
+   "labels": [
+    "ass:manifold"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Theorem 1.3",
+   "kind": "theorem",
+   "number": "1.3",
+   "title": "",
+   "section": "1",
+   "labels": [
+    "thm:main",
+    "eq:target-group"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Sec 2",
+   "kind": "section",
+   "number": "2",
+   "title": "Differential lines and section ratios",
+   "section": "2",
+   "labels": [],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Lemma 2.1",
+   "kind": "lemma",
+   "number": "2.1",
+   "title": "Closed-form argument",
+   "section": "2",
+   "labels": [
+    "lem:ratios",
+    "eq:wedge-ratio",
+    "eq:wedge-description"
+   ],
+   "has_proof": true,
+   "cites": [
+    [
+     "Hironaka",
+     ""
+    ],
+    [
+     "Demailly",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "Lemma 2.2",
+   "kind": "lemma",
+   "number": "2.2",
+   "title": "Saturated meromorphic directions",
+   "section": "2",
+   "labels": [
+    "lem:saturation"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Remark 2.3",
+   "kind": "remark",
+   "number": "2.3",
+   "title": "Comparison of differential conventions",
+   "section": "2",
+   "labels": [
+    "rem:conventions"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Lemma 2.4",
+   "kind": "lemma",
+   "number": "2.4",
+   "title": "Rational descent",
+   "section": "2",
+   "labels": [
+    "lem:rational-descent"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Sec 3",
+   "kind": "section",
+   "number": "3",
+   "title": "A manifold criterion for specialness and fundamental groups",
+   "section": "3",
+   "labels": [],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Proposition 3.1",
+   "kind": "proposition",
+   "number": "3.1",
+   "title": "Transfer criterion",
+   "section": "3",
+   "labels": [
+    "prop:transfer",
+    "item:even",
+    "item:fibres",
+    "item:ordinary",
+    "item:root",
+    "eq:group-surjection",
+    "eq:tensor-coefficients",
+    "eq:descended-tensors"
+   ],
+   "has_proof": true,
+   "cites": [
+    [
+     "Ehresmann",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "Sec 4",
+   "kind": "section",
+   "number": "4",
+   "title": "Four genus-one factors over the root orbifold",
+   "section": "4",
+   "labels": [
+    "sec:quadrics",
+    "eq:quadrics"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Proposition 4.1",
+   "kind": "proposition",
+   "number": "4.1",
+   "title": "",
+   "section": "4",
+   "labels": [
+    "prop:eightfold"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Lemma 4.2",
+   "kind": "lemma",
+   "number": "4.2",
+   "title": "Simultaneous parameter choice",
+   "section": "4",
+   "labels": [
+    "lem:parameters",
+    "item:total-smooth",
+    "item:free",
+    "item:triples",
+    "item:pairs",
+    "eq:fixed-dimension"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Lemma 4.3",
+   "kind": "lemma",
+   "number": "4.3",
+   "title": "Projectivity",
+   "section": "4",
+   "labels": [
+    "lem:projectivity",
+    "eq:square-target"
+   ],
+   "has_proof": true,
+   "cites": [
+    [
+     "GAGA",
+     ""
+    ],
+    [
+     "Stacks",
+     "Tag~01WG"
+    ]
+   ]
+  },
+  {
+   "id": "Lemma 4.4",
+   "kind": "lemma",
+   "number": "4.4",
+   "title": "Fibres and submersions over base divisors",
+   "section": "4",
+   "labels": [
+    "lem:fibres-witnesses",
+    "eq:vertical-jacobian"
+   ],
+   "has_proof": true,
+   "cites": [
+    [
+     "Stacks",
+     "Tag~01XS"
+    ]
+   ]
+  },
+  {
+   "id": "Sec A",
+   "kind": "section",
+   "number": "A",
+   "title": "An alternative construction using auxiliary double covers",
+   "section": "A",
+   "labels": [
+    "app:branched"
+   ],
+   "has_proof": false,
+   "cites": []
+  },
+  {
+   "id": "Lemma A.1",
+   "kind": "lemma",
+   "number": "A.1",
+   "title": "An auxiliary branched cover",
+   "section": "A",
+   "labels": [
+    "lem:branched-cover"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Lemma A.2",
+   "kind": "lemma",
+   "number": "A.2",
+   "title": "An action on a product of elliptic curves",
+   "section": "A",
+   "labels": [
+    "lem:branched-action"
+   ],
+   "has_proof": true,
+   "cites": []
+  },
+  {
+   "id": "Proposition A.3",
+   "kind": "proposition",
+   "number": "A.3",
+   "title": "A manifold model of dimension fourteen",
+   "section": "A",
+   "labels": [
+    "prop:branched-model"
+   ],
+   "has_proof": true,
+   "cites": []
+  }
+ ],
+ "edges": [
+  {
+   "from": "Sec 1",
+   "to": "Definition 1.1",
+   "count": 1,
+   "labels": [
+    "def:special"
+   ]
+  },
+  {
+   "from": "Sec 1",
+   "to": "Remark 2.3",
+   "count": 1,
+   "labels": [
+    "rem:conventions"
+   ]
+  },
+  {
+   "from": "Sec 1",
+   "to": "Theorem 1.3",
+   "count": 2,
+   "labels": [
+    "eq:target-group",
+    "thm:main"
+   ]
+  },
+  {
+   "from": "Sec 1",
+   "to": "Assumption 1.2",
+   "count": 1,
+   "labels": [
+    "ass:manifold"
+   ]
+  },
+  {
+   "from": "Sec 1",
+   "to": "Proposition 3.1",
+   "count": 1,
+   "labels": [
+    "prop:transfer"
+   ]
+  },
+  {
+   "from": "Sec 1",
+   "to": "Sec A",
+   "count": 1,
+   "labels": [
+    "app:branched"
+   ]
+  },
+  {
+   "from": "Assumption 1.2",
+   "to": "Definition 1.1",
+   "count": 1,
+   "labels": [
+    "def:special"
+   ]
+  },
+  {
+   "from": "Theorem 1.3",
+   "to": "Assumption 1.2",
+   "count": 2,
+   "labels": [
+    "ass:manifold"
+   ]
+  },
+  {
+   "from": "Theorem 1.3",
+   "to": "Proposition 4.1",
+   "count": 1,
+   "labels": [
+    "prop:eightfold"
+   ]
+  },
+  {
+   "from": "Theorem 1.3",
+   "to": "Proposition 3.1",
+   "count": 1,
+   "labels": [
+    "prop:transfer"
+   ]
+  },
+  {
+   "from": "Remark 2.3",
+   "to": "Lemma 2.2",
+   "count": 1,
+   "labels": [
+    "lem:saturation"
+   ]
+  },
+  {
+   "from": "Remark 2.3",
+   "to": "Definition 1.1",
+   "count": 1,
+   "labels": [
+    "def:special"
+   ]
+  },
+  {
+   "from": "Proposition 3.1",
+   "to": "Assumption 1.2",
+   "count": 2,
+   "labels": [
+    "ass:manifold"
+   ]
+  },
+  {
+   "from": "Proposition 3.1",
+   "to": "Lemma 2.1",
+   "count": 3,
+   "labels": [
+    "lem:ratios"
+   ]
+  },
+  {
+   "from": "Proposition 3.1",
+   "to": "Lemma 2.4",
+   "count": 1,
+   "labels": [
+    "lem:rational-descent"
+   ]
+  },
+  {
+   "from": "Proposition 3.1",
+   "to": "Lemma 2.2",
+   "count": 2,
+   "labels": [
+    "lem:saturation"
+   ]
+  },
+  {
+   "from": "Sec 4",
+   "to": "Proposition 3.1",
+   "count": 2,
+   "labels": [
+    "prop:transfer"
+   ]
+  },
+  {
+   "from": "Sec 4",
+   "to": "Sec 1",
+   "count": 1,
+   "labels": [
+    "eq:root-line"
+   ]
+  },
+  {
+   "from": "Proposition 4.1",
+   "to": "Proposition 3.1",
+   "count": 2,
+   "labels": [
+    "prop:transfer"
+   ]
+  },
+  {
+   "from": "Proposition 4.1",
+   "to": "Lemma 4.4",
+   "count": 2,
+   "labels": [
+    "lem:fibres-witnesses"
+   ]
+  },
+  {
+   "from": "Lemma 4.2",
+   "to": "Sec 4",
+   "count": 1,
+   "labels": [
+    "eq:quadrics"
+   ]
+  },
+  {
+   "from": "Sec A",
+   "to": "Proposition 3.1",
+   "count": 2,
+   "labels": [
+    "prop:transfer"
+   ]
+  },
+  {
+   "from": "Sec A",
+   "to": "Assumption 1.2",
+   "count": 1,
+   "labels": [
+    "ass:manifold"
+   ]
+  },
+  {
+   "from": "Sec A",
+   "to": "Theorem 1.3",
+   "count": 1,
+   "labels": [
+    "thm:main"
+   ]
+  },
+  {
+   "from": "Proposition A.3",
+   "to": "Lemma A.2",
+   "count": 2,
+   "labels": [
+    "lem:branched-action"
+   ]
+  },
+  {
+   "from": "Proposition A.3",
+   "to": "Lemma A.1",
+   "count": 1,
+   "labels": [
+    "lem:branched-cover"
+   ]
+  }
+ ],
+ "unresolved_refs": {},
+ "missing_inputs": [],
+ "pdf_text_comparison": {
+  "nodes_only_tex": [],
+  "nodes_only_pdf": [],
+  "edges_both": [
+   [
+    "Assumption 1.2",
+    "Definition 1.1"
+   ],
+   [
+    "Proposition 3.1",
+    "Assumption 1.2"
+   ],
+   [
+    "Proposition 3.1",
+    "Lemma 2.1"
+   ],
+   [
+    "Proposition 3.1",
+    "Lemma 2.2"
+   ],
+   [
+    "Proposition 3.1",
+    "Lemma 2.4"
+   ],
+   [
+    "Proposition 4.1",
+    "Lemma 4.4"
+   ],
+   [
+    "Proposition 4.1",
+    "Proposition 3.1"
+   ],
+   [
+    "Proposition A.3",
+    "Lemma A.1"
+   ],
+   [
+    "Proposition A.3",
+    "Lemma A.2"
+   ],
+   [
+    "Remark 2.3",
+    "Definition 1.1"
+   ],
+   [
+    "Remark 2.3",
+    "Lemma 2.2"
+   ],
+   [
+    "Theorem 1.3",
+    "Assumption 1.2"
+   ],
+   [
+    "Theorem 1.3",
+    "Proposition 3.1"
+   ],
+   [
+    "Theorem 1.3",
+    "Proposition 4.1"
+   ]
+  ],
+  "edges_only_tex": [],
+  "edges_only_pdf": [
+   [
+    "Proposition A.3",
+    "Assumption 1.2"
+   ],
+   [
+    "Proposition A.3",
+    "Proposition 3.1"
+   ],
+   [
+    "Proposition A.3",
+    "Theorem 1.3"
+   ]
+  ]
+ }
+}
